@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,700&display=swap');
+@import 'tailwindcss';
+
+:root {
+  font-family: 'Manrope', sans-serif;
+}
+
+body {
+  margin: 0;
+}
+
+.font-serif {
+  font-family: 'Fraunces', serif;
+}
+
+.sparkle {
+  position: absolute;
+  right: 14px;
+  top: 12px;
+  width: 9px;
+  height: 9px;
+  border-radius: 9999px;
+  background: rgba(250, 204, 21, 0.9);
+  box-shadow: 0 0 0 0 rgba(250, 204, 21, 0.7);
+}
+
+.sparkle-delayed {
+  right: 36px;
+  top: 24px;
+  width: 6px;
+  height: 6px;
+  animation-delay: 0.35s;
+}
+
+@keyframes pingSlow {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(250, 204, 21, 0.7);
+  }
+  70% {
+    transform: scale(1.8);
+    box-shadow: 0 0 0 10px rgba(250, 204, 21, 0);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(250, 204, 21, 0);
+  }
+}
+
+.animate-ping-slow {
+  animation: pingSlow 1.8s infinite;
+}
